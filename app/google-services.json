@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "796222929444",
+    "project_id": "raabta-989a5",
+    "storage_bucket": "raabta-989a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796222929444:android:888ff24a72d41dc24b76b1",
+        "android_client_info": {
+          "package_name": "com.example.raabta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtbOuQ2cI5ByAbg45nax3WwJH-e4DH204"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
